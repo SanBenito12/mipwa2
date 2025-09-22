@@ -1,0 +1,26 @@
+{
+    "name": "Aplicación Web Progresiva",
+    "short_name": "PWA",
+    "description": "Una aplicación web progresiva de ejemplo con funcionalidades de dibujo y gráficos",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "theme_color": "#FFDF00",
+    "background_color": "#FFDF00",
+    "lang": "es",
+    "icons": [
+        {
+            "src": "./iconos/homescreen192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "./iconos/homescreen144.png",
+            "sizes": "144x144",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}
